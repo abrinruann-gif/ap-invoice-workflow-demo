@@ -1,0 +1,222 @@
+{
+  "id": "B20261230-191937-14DF-001",
+  "batch_id": "B20261230-191937-14DF",
+  "file_name": "INV-001_northwind_valid.pdf",
+  "sha256": "f9a8b21334cfcc517d7efa0cfd2d79646847bacad72d30d14d774c9363ff812c",
+  "stored_file": "runs\\store\\files\\B20261230-191937-14DF-001.pdf",
+  "status": "posted",
+  "invoice_date": "2026-12-02",
+  "extraction": {
+    "invoice": {
+      "vendor_name": "Northwind Industrial Supplies LLC",
+      "invoice_number": "NWI-88213",
+      "invoice_date": "2026-12-02",
+      "po_number": "PO-2026-0412",
+      "currency": "USD",
+      "tax_included": false,
+      "tax_rate_pct": "8",
+      "lines": [
+        {
+          "description": "M8 hex bolts, box of 100",
+          "quantity": "40",
+          "unit_price": "85.00",
+          "amount": "3400.00",
+          "confidence": 0.95
+        },
+        {
+          "description": "Stainless washers, pack of 500",
+          "quantity": "12",
+          "unit_price": "100.00",
+          "amount": "1200.00",
+          "confidence": 0.95
+        },
+        {
+          "description": "Thread-lock compound, 50 ml",
+          "quantity": "20",
+          "unit_price": "80.00",
+          "amount": "1600.00",
+          "confidence": 0.95
+        }
+      ],
+      "subtotal": "6200.00",
+      "tax": "496.00",
+      "total": "6696.00",
+      "confidence": {
+        "vendor_name": 0.95,
+        "invoice_number": 0.98,
+        "po_number": 0.98,
+        "currency": 0.93,
+        "invoice_date": 0.98,
+        "subtotal": 0.98,
+        "tax": 0.98,
+        "total": 0.98
+      },
+      "source": {
+        "vendor_name": "text",
+        "invoice_number": "text",
+        "po_number": "text",
+        "currency": "text",
+        "invoice_date": "text",
+        "subtotal": "text",
+        "tax": "text",
+        "total": "text"
+      }
+    },
+    "notes": [],
+    "pages": [
+      {
+        "number": 1,
+        "source": "text",
+        "confidence": 1.0,
+        "characters": 507,
+        "error": null
+      }
+    ],
+    "text": "Northwind Industrial Supplies LLC\n1200 Commerce Park Drive, Columbus, OH 43215\nar@northwind-supplies.com EIN 31-4420187\nINVOICE\nBill to: Halden Manufacturing Inc., 88 Foundry Road, Pittsburgh, PA 15201\nInvoice No: NWI-88213\nInvoice Date: 2026-12-02\nPO Number: PO-2026-0412\nDescription Qty Unit price Amount\nM8 hex bolts, box of 100 40 85.00 3,400.00\nStainless washers, pack of 500 12 100.00 1,200.00\nThread-lock compound, 50 ml 20 80.00 1,600.00\nSubtotal $6,200.00\nSales tax (8%) $496.00\nTotal Due $6,696.00",
+    "llm": {}
+  },
+  "decision": "APPROVE",
+  "report": {
+    "decision": "APPROVE",
+    "headline": "All controls passed. $6,696.00 is approved for payment.",
+    "stages": [
+      {
+        "stage": "Extraction",
+        "status": "passed",
+        "summary": "All fields read with sufficient confidence",
+        "findings": []
+      },
+      {
+        "stage": "Duplicate check",
+        "status": "passed",
+        "summary": "No prior posting found",
+        "findings": []
+      },
+      {
+        "stage": "Vendor master",
+        "status": "passed",
+        "summary": "Matched V-1001 Northwind Industrial Supplies LLC (active)",
+        "findings": []
+      },
+      {
+        "stage": "Invoice date",
+        "status": "passed",
+        "summary": "Dated 02 Dec 2026, 23 days before processing",
+        "findings": []
+      },
+      {
+        "stage": "PO reference",
+        "status": "passed",
+        "summary": "PO-2026-0412 is open, issued to Northwind Industrial Supplies LLC",
+        "findings": []
+      },
+      {
+        "stage": "Arithmetic",
+        "status": "passed",
+        "summary": "Line math and totals reconcile",
+        "findings": []
+      },
+      {
+        "stage": "Line matching",
+        "status": "passed",
+        "summary": "3 of 3 lines matched to PO-2026-0412",
+        "findings": []
+      },
+      {
+        "stage": "PO balance and tolerance",
+        "status": "passed",
+        "summary": "PO PO-2026-0412 fully billed within tolerance",
+        "findings": [
+          {
+            "severity": "info",
+            "code": "FULLY_BILLED",
+            "message": "PO PO-2026-0412 is fully billed. The variance of $0.00 is within the $62.00 tolerance.",
+            "action": "",
+            "stage": "PO balance and tolerance"
+          }
+        ]
+      }
+    ],
+    "next_steps": [],
+    "line_matches": [
+      {
+        "line": 1,
+        "description": "M8 hex bolts, box of 100",
+        "quantity": "40",
+        "unit_price": "85.00",
+        "amount": "3400.00",
+        "basis": "as invoiced",
+        "po_line": 1,
+        "po_description": "M8 hex bolts box of 100",
+        "similarity": 1.0,
+        "status": "matched",
+        "remaining_quantity": "40",
+        "remaining_amount": null,
+        "price_variance_pct": 0.0
+      },
+      {
+        "line": 2,
+        "description": "Stainless washers, pack of 500",
+        "quantity": "12",
+        "unit_price": "100.00",
+        "amount": "1200.00",
+        "basis": "as invoiced",
+        "po_line": 2,
+        "po_description": "Stainless washers pack of 500",
+        "similarity": 1.0,
+        "status": "matched",
+        "remaining_quantity": "12",
+        "remaining_amount": null,
+        "price_variance_pct": 0.0
+      },
+      {
+        "line": 3,
+        "description": "Thread-lock compound, 50 ml",
+        "quantity": "20",
+        "unit_price": "80.00",
+        "amount": "1600.00",
+        "basis": "as invoiced",
+        "po_line": 3,
+        "po_description": "Thread-lock compound 50 ml",
+        "similarity": 1.0,
+        "status": "matched",
+        "remaining_quantity": "20",
+        "remaining_amount": null,
+        "price_variance_pct": 0.0
+      }
+    ],
+    "balance": {
+      "authorised": "6200.00",
+      "billed_before": "0.00",
+      "this_invoice": "6200.00",
+      "cumulative": "6200.00",
+      "remaining_before": "6200.00",
+      "remaining_after": "0.00",
+      "tolerance": "62.00",
+      "excess": "0"
+    },
+    "candidates": [],
+    "amounts": {
+      "total": "6696.00",
+      "released": "6696.00",
+      "at_risk": "0.00"
+    },
+    "not_evaluated": [],
+    "findings": [
+      {
+        "severity": "info",
+        "code": "FULLY_BILLED",
+        "message": "PO PO-2026-0412 is fully billed. The variance of $0.00 is within the $62.00 tolerance.",
+        "action": "",
+        "stage": "PO balance and tolerance"
+      }
+    ]
+  },
+  "posted": {
+    "at": "2026-12-30T19:20:51",
+    "by": "Reviewer",
+    "via": "batch",
+    "override": null
+  },
+  "reviews": []
+}

@@ -1,0 +1,9 @@
+streamlit>=1.40
+pdfplumber>=0.11
+reportlab>=4.0
+pillow>=10.1
+pandas>=2.0
+pydantic>=2.5
+pytest>=8.0
+# Optional, for OCR of scanned invoices: install the Tesseract binary (brew install tesseract / apt install tesseract-ocr)
+# Optional, for the AI fill: set ANTHROPIC_API_KEY in the environment. Without it the AI fill is simply off.

@@ -1,0 +1,242 @@
+{
+  "id": "B20261230-191937-14DF-002",
+  "batch_id": "B20261230-191937-14DF",
+  "file_name": "INV-007_summit_scanned.pdf",
+  "sha256": "10a146ff725561900232ec525108a4a8fb7f528019f408f9e60dbfe95ae68641",
+  "stored_file": "runs\\store\\files\\B20261230-191937-14DF-002.pdf",
+  "status": "posted",
+  "invoice_date": "2026-12-01",
+  "extraction": {
+    "invoice": {
+      "vendor_name": "Summit Print & Signage LLC",
+      "invoice_number": "SPS-3302",
+      "invoice_date": "2026-12-01",
+      "po_number": "PO-2026-0470",
+      "currency": "USD",
+      "tax_included": false,
+      "tax_rate_pct": "7.25",
+      "lines": [
+        {
+          "description": "Trade show banner, 8 ft",
+          "quantity": "2",
+          "unit_price": "340.00",
+          "amount": "680.00",
+          "confidence": 0.902
+        },
+        {
+          "description": "Booth graphics kit",
+          "quantity": "1",
+          "unit_price": "600.00",
+          "amount": "600.00",
+          "confidence": 0.902
+        }
+      ],
+      "subtotal": "1280.00",
+      "tax": "92.80",
+      "total": "1372.80",
+      "confidence": {
+        "vendor_name": 0.902,
+        "invoice_number": 0.93,
+        "po_number": 0.93,
+        "currency": 0.5,
+        "invoice_date": 0.93,
+        "subtotal": 0.93,
+        "tax": 0.93,
+        "total": 0.93
+      },
+      "source": {
+        "vendor_name": "ocr",
+        "invoice_number": "ocr",
+        "po_number": "ocr",
+        "currency": "derived",
+        "invoice_date": "ocr",
+        "subtotal": "ocr",
+        "tax": "ocr",
+        "total": "ocr"
+      }
+    },
+    "notes": [
+      {
+        "field": "page",
+        "code": "OCR_PAGE",
+        "severity": "info",
+        "message": "Page 1 was read by OCR at 95% word confidence."
+      },
+      {
+        "field": "currency",
+        "code": "CURRENCY_ASSUMED",
+        "severity": "review",
+        "message": "No currency stated, so USD is assumed. Confirm before release."
+      }
+    ],
+    "pages": [
+      {
+        "number": 1,
+        "source": "ocr",
+        "confidence": 0.949,
+        "characters": 328,
+        "error": null
+      }
+    ],
+    "text": "Summit Print & Signage LLC\n418 Foundry Lane, Akron, OH 44308\nbilling@summitprint.example\nInvoice No: SPS-3302\nInvoice Date: 2026-12-01\nPO Number: PO-2026-0470\nDescription Qty Unit price Amount\nTrade show banner, 8 ft 2 340.00 680.00\nBooth graphics kit 1 600.00 600.00\nSubtotal 1,280.00\nSales tax (7.25%) 92.80\nTotal Due 1,372.80",
+    "llm": {}
+  },
+  "decision": "APPROVE",
+  "report": {
+    "decision": "APPROVE",
+    "headline": "All controls passed. $1,372.80 is approved for payment.",
+    "stages": [
+      {
+        "stage": "Extraction",
+        "status": "passed",
+        "summary": "All fields read with sufficient confidence",
+        "findings": [
+          {
+            "severity": "info",
+            "code": "OCR_PAGE",
+            "message": "Page 1 was read by OCR at 95% word confidence.",
+            "action": "",
+            "stage": "Extraction"
+          },
+          {
+            "severity": "info",
+            "code": "CURRENCY_CORROBORATED",
+            "message": "The invoice does not state its currency clearly (CURRENCY_ASSUMED). The PO and the vendor master both use USD, so it is accepted.",
+            "action": "",
+            "stage": "Extraction"
+          }
+        ]
+      },
+      {
+        "stage": "Duplicate check",
+        "status": "passed",
+        "summary": "No prior posting found",
+        "findings": []
+      },
+      {
+        "stage": "Vendor master",
+        "status": "passed",
+        "summary": "Matched V-1005 Summit Print & Signage LLC (active)",
+        "findings": []
+      },
+      {
+        "stage": "Invoice date",
+        "status": "passed",
+        "summary": "Dated 01 Dec 2026, 24 days before processing",
+        "findings": []
+      },
+      {
+        "stage": "PO reference",
+        "status": "passed",
+        "summary": "PO-2026-0470 is open, issued to Summit Print & Signage LLC",
+        "findings": []
+      },
+      {
+        "stage": "Arithmetic",
+        "status": "passed",
+        "summary": "Line math and totals reconcile",
+        "findings": []
+      },
+      {
+        "stage": "Line matching",
+        "status": "passed",
+        "summary": "2 of 2 lines matched to PO-2026-0470",
+        "findings": []
+      },
+      {
+        "stage": "PO balance and tolerance",
+        "status": "passed",
+        "summary": "PO PO-2026-0470 fully billed within tolerance",
+        "findings": [
+          {
+            "severity": "info",
+            "code": "FULLY_BILLED",
+            "message": "PO PO-2026-0470 is fully billed. The variance of $0.00 is within the $12.80 tolerance.",
+            "action": "",
+            "stage": "PO balance and tolerance"
+          }
+        ]
+      }
+    ],
+    "next_steps": [],
+    "line_matches": [
+      {
+        "line": 1,
+        "description": "Trade show banner, 8 ft",
+        "quantity": "2",
+        "unit_price": "340.00",
+        "amount": "680.00",
+        "basis": "as invoiced",
+        "po_line": 1,
+        "po_description": "Trade show banner 8 ft",
+        "similarity": 1.0,
+        "status": "matched",
+        "remaining_quantity": "2",
+        "remaining_amount": null,
+        "price_variance_pct": 0.0
+      },
+      {
+        "line": 2,
+        "description": "Booth graphics kit",
+        "quantity": "1",
+        "unit_price": "600.00",
+        "amount": "600.00",
+        "basis": "as invoiced",
+        "po_line": 2,
+        "po_description": "Booth graphics kit",
+        "similarity": 1.0,
+        "status": "matched",
+        "remaining_quantity": "1",
+        "remaining_amount": null,
+        "price_variance_pct": 0.0
+      }
+    ],
+    "balance": {
+      "authorised": "1280.00",
+      "billed_before": "0.00",
+      "this_invoice": "1280.00",
+      "cumulative": "1280.00",
+      "remaining_before": "1280.00",
+      "remaining_after": "0.00",
+      "tolerance": "12.80",
+      "excess": "0"
+    },
+    "candidates": [],
+    "amounts": {
+      "total": "1372.80",
+      "released": "1372.80",
+      "at_risk": "0.00"
+    },
+    "not_evaluated": [],
+    "findings": [
+      {
+        "severity": "info",
+        "code": "OCR_PAGE",
+        "message": "Page 1 was read by OCR at 95% word confidence.",
+        "action": "",
+        "stage": "Extraction"
+      },
+      {
+        "severity": "info",
+        "code": "CURRENCY_CORROBORATED",
+        "message": "The invoice does not state its currency clearly (CURRENCY_ASSUMED). The PO and the vendor master both use USD, so it is accepted.",
+        "action": "",
+        "stage": "Extraction"
+      },
+      {
+        "severity": "info",
+        "code": "FULLY_BILLED",
+        "message": "PO PO-2026-0470 is fully billed. The variance of $0.00 is within the $12.80 tolerance.",
+        "action": "",
+        "stage": "PO balance and tolerance"
+      }
+    ]
+  },
+  "posted": {
+    "at": "2026-12-30T19:20:47",
+    "by": "Reviewer",
+    "via": "batch",
+    "override": null
+  },
+  "reviews": []
+}

@@ -1,0 +1,150 @@
+{
+  "id": "B20261230-191937-14DF-005",
+  "batch_id": "B20261230-191937-14DF",
+  "file_name": "INV-002_northwind_duplicate.pdf",
+  "sha256": "ce35ca8f987a793afaeb08e84da6ad0fce8dfa8a173867a05f972a2db1084645",
+  "stored_file": "runs\\store\\files\\B20261230-191937-14DF-005.pdf",
+  "status": "rejected",
+  "invoice_date": "2026-10-14",
+  "extraction": {
+    "invoice": {
+      "vendor_name": "Northwind Industrial Supplies LLC",
+      "invoice_number": "NWI-88190",
+      "invoice_date": "2026-10-14",
+      "po_number": "PO-2026-0301",
+      "currency": "USD",
+      "tax_included": false,
+      "tax_rate_pct": "8",
+      "lines": [
+        {
+          "description": "Fasteners and hardware Q3 batch",
+          "quantity": "1",
+          "unit_price": "4150.00",
+          "amount": "4150.00",
+          "confidence": 0.95
+        }
+      ],
+      "subtotal": "4150.00",
+      "tax": "332.00",
+      "total": "4482.00",
+      "confidence": {
+        "vendor_name": 0.95,
+        "invoice_number": 0.98,
+        "po_number": 0.98,
+        "currency": 0.93,
+        "invoice_date": 0.98,
+        "subtotal": 0.98,
+        "tax": 0.98,
+        "total": 0.98
+      },
+      "source": {
+        "vendor_name": "text",
+        "invoice_number": "text",
+        "po_number": "text",
+        "currency": "text",
+        "invoice_date": "text",
+        "subtotal": "text",
+        "tax": "text",
+        "total": "text"
+      }
+    },
+    "notes": [],
+    "pages": [
+      {
+        "number": 1,
+        "source": "text",
+        "confidence": 1.0,
+        "characters": 388,
+        "error": null
+      }
+    ],
+    "text": "Northwind Industrial Supplies LLC\n1200 Commerce Park Drive, Columbus, OH 43215\nar@northwind-supplies.com EIN 31-4420187\nINVOICE\nInvoice # NWI-88190\nDate: 14 Oct 2026\nYour PO: PO-2026-0301\nTerms: Net 30\nBill to: Halden Manufacturing Inc., Pittsburgh, PA\nItem Qty Rate Amount\nFasteners and hardware Q3 batch 1 4,150.00 4,150.00\nSubtotal $4,150.00\nSales tax (8%) $332.00\nAmount Due $4,482.00",
+    "llm": {}
+  },
+  "decision": "REJECT",
+  "report": {
+    "decision": "REJECT",
+    "headline": "NWI-88190 from V-1001 was already posted on 2026-10-14 against PO-2026-0301 for $4,482.00.",
+    "stages": [
+      {
+        "stage": "Extraction",
+        "status": "passed",
+        "summary": "All fields read with sufficient confidence",
+        "findings": []
+      },
+      {
+        "stage": "Duplicate check",
+        "status": "stopped",
+        "summary": "Duplicate of an invoice already posted",
+        "findings": [
+          {
+            "severity": "reject",
+            "code": "DUPLICATE_INVOICE",
+            "message": "NWI-88190 from V-1001 was already posted on 2026-10-14 against PO-2026-0301 for $4,482.00.",
+            "action": "Do not pay. Confirm the original payment, then tell the vendor it is a duplicate.",
+            "stage": "Duplicate check"
+          }
+        ]
+      },
+      {
+        "stage": "Vendor master",
+        "status": "skipped",
+        "summary": "Not run: Duplicate check rejected the invoice",
+        "findings": []
+      },
+      {
+        "stage": "Invoice date",
+        "status": "skipped",
+        "summary": "Not run: Duplicate check rejected the invoice",
+        "findings": []
+      },
+      {
+        "stage": "PO reference",
+        "status": "skipped",
+        "summary": "Not run: Duplicate check rejected the invoice",
+        "findings": []
+      },
+      {
+        "stage": "Arithmetic",
+        "status": "skipped",
+        "summary": "Not run: Duplicate check rejected the invoice",
+        "findings": []
+      },
+      {
+        "stage": "Line matching",
+        "status": "skipped",
+        "summary": "Not run: Duplicate check rejected the invoice",
+        "findings": []
+      },
+      {
+        "stage": "PO balance and tolerance",
+        "status": "skipped",
+        "summary": "Not run: Duplicate check rejected the invoice",
+        "findings": []
+      }
+    ],
+    "next_steps": [
+      "Do not pay. Confirm the original payment, then tell the vendor it is a duplicate."
+    ],
+    "line_matches": [],
+    "balance": {},
+    "candidates": [],
+    "amounts": {
+      "total": "4482.00",
+      "released": "0.00",
+      "at_risk": "4482.00"
+    },
+    "not_evaluated": [],
+    "findings": [
+      {
+        "severity": "reject",
+        "code": "DUPLICATE_INVOICE",
+        "message": "NWI-88190 from V-1001 was already posted on 2026-10-14 against PO-2026-0301 for $4,482.00.",
+        "action": "Do not pay. Confirm the original payment, then tell the vendor it is a duplicate.",
+        "stage": "Duplicate check"
+      }
+    ]
+  },
+  "posted": null,
+  "reviews": []
+}

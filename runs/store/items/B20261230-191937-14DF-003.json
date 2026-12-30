@@ -1,0 +1,200 @@
+{
+  "id": "B20261230-191937-14DF-003",
+  "batch_id": "B20261230-191937-14DF",
+  "file_name": "INV-009_maple_tax_included.pdf",
+  "sha256": "8e1ffc096dd12c165fe2c7f2dd1dd78a67c5b88ea33bd3a555b7a653245876a3",
+  "stored_file": "runs\\store\\files\\B20261230-191937-14DF-003.pdf",
+  "status": "posted",
+  "invoice_date": "2026-12-10",
+  "extraction": {
+    "invoice": {
+      "vendor_name": "Maple Office Solutions Ltd.",
+      "invoice_number": "MOS-5501",
+      "invoice_date": "2026-12-10",
+      "po_number": "PO-2026-0480",
+      "currency": "USD",
+      "tax_included": true,
+      "tax_rate_pct": "8",
+      "lines": [
+        {
+          "description": "Standing desk 1.2m",
+          "quantity": "3",
+          "unit_price": "540.00",
+          "amount": "1620.00",
+          "confidence": 0.95
+        }
+      ],
+      "subtotal": "1500.00",
+      "tax": "120.00",
+      "total": "1620.00",
+      "confidence": {
+        "vendor_name": 0.95,
+        "invoice_number": 0.98,
+        "po_number": 0.98,
+        "currency": 0.93,
+        "invoice_date": 0.98,
+        "total": 0.98,
+        "subtotal": 0.9,
+        "tax": 0.9
+      },
+      "source": {
+        "vendor_name": "text",
+        "invoice_number": "text",
+        "po_number": "text",
+        "currency": "text",
+        "invoice_date": "text",
+        "total": "text",
+        "subtotal": "derived",
+        "tax": "derived"
+      }
+    },
+    "notes": [
+      {
+        "field": "subtotal",
+        "code": "TAX_INCLUDED",
+        "severity": "info",
+        "message": "The total includes 8% tax. Net 1500.00 and tax 120.00 were derived from it."
+      }
+    ],
+    "pages": [
+      {
+        "number": 1,
+        "source": "text",
+        "confidence": 1.0,
+        "characters": 328,
+        "error": null
+      }
+    ],
+    "text": "Maple Office Solutions Ltd.\n88 Harbour Road, Denver, CO 80202\nap@maple-office.example\nINVOICE\nInvoice # MOS-5501\nDate: 10 Dec 2026\nYour PO: PO-2026-0480\nTerms: Net 30\nBill to: Halden Manufacturing Inc., Pittsburgh, PA\nPrices include 8% VAT\nItem Qty Rate Amount\nStanding desk 1.2m 3 540.00 1,620.00\nTotal (incl. 8% tax) $1,620.00",
+    "llm": {}
+  },
+  "decision": "APPROVE",
+  "report": {
+    "decision": "APPROVE",
+    "headline": "All controls passed. $1,620.00 is approved for payment.",
+    "stages": [
+      {
+        "stage": "Extraction",
+        "status": "passed",
+        "summary": "All fields read with sufficient confidence",
+        "findings": [
+          {
+            "severity": "info",
+            "code": "TAX_INCLUDED",
+            "message": "The total includes 8% tax. Net 1500.00 and tax 120.00 were derived from it.",
+            "action": "",
+            "stage": "Extraction"
+          }
+        ]
+      },
+      {
+        "stage": "Duplicate check",
+        "status": "passed",
+        "summary": "No prior posting found",
+        "findings": []
+      },
+      {
+        "stage": "Vendor master",
+        "status": "passed",
+        "summary": "Matched V-1006 Maple Office Solutions Ltd. (active)",
+        "findings": []
+      },
+      {
+        "stage": "Invoice date",
+        "status": "passed",
+        "summary": "Dated 10 Dec 2026, 15 days before processing",
+        "findings": []
+      },
+      {
+        "stage": "PO reference",
+        "status": "passed",
+        "summary": "PO-2026-0480 is open, issued to Maple Office Solutions Ltd.",
+        "findings": []
+      },
+      {
+        "stage": "Arithmetic",
+        "status": "passed",
+        "summary": "Line math and totals reconcile",
+        "findings": []
+      },
+      {
+        "stage": "Line matching",
+        "status": "passed",
+        "summary": "1 of 1 lines matched to PO-2026-0480",
+        "findings": []
+      },
+      {
+        "stage": "PO balance and tolerance",
+        "status": "passed",
+        "summary": "PO PO-2026-0480 fully billed within tolerance",
+        "findings": [
+          {
+            "severity": "info",
+            "code": "FULLY_BILLED",
+            "message": "PO PO-2026-0480 is fully billed. The variance of $0.00 is within the $15.00 tolerance.",
+            "action": "",
+            "stage": "PO balance and tolerance"
+          }
+        ]
+      }
+    ],
+    "next_steps": [],
+    "line_matches": [
+      {
+        "line": 1,
+        "description": "Standing desk 1.2m",
+        "quantity": "3",
+        "unit_price": "500.00",
+        "amount": "1500.00",
+        "basis": "net of tax",
+        "po_line": 1,
+        "po_description": "Standing desk 1.2m",
+        "similarity": 1.0,
+        "status": "matched",
+        "remaining_quantity": "3",
+        "remaining_amount": null,
+        "price_variance_pct": 0.0
+      }
+    ],
+    "balance": {
+      "authorised": "1500.00",
+      "billed_before": "0.00",
+      "this_invoice": "1500.00",
+      "cumulative": "1500.00",
+      "remaining_before": "1500.00",
+      "remaining_after": "0.00",
+      "tolerance": "15.00",
+      "excess": "0"
+    },
+    "candidates": [],
+    "amounts": {
+      "total": "1620.00",
+      "released": "1620.00",
+      "at_risk": "0.00"
+    },
+    "not_evaluated": [],
+    "findings": [
+      {
+        "severity": "info",
+        "code": "TAX_INCLUDED",
+        "message": "The total includes 8% tax. Net 1500.00 and tax 120.00 were derived from it.",
+        "action": "",
+        "stage": "Extraction"
+      },
+      {
+        "severity": "info",
+        "code": "FULLY_BILLED",
+        "message": "PO PO-2026-0480 is fully billed. The variance of $0.00 is within the $15.00 tolerance.",
+        "action": "",
+        "stage": "PO balance and tolerance"
+      }
+    ]
+  },
+  "posted": {
+    "at": "2026-12-30T19:20:55",
+    "by": "Reviewer",
+    "via": "batch",
+    "override": null
+  },
+  "reviews": []
+}

@@ -1,0 +1,57 @@
+{
+  "company": "Halden Manufacturing Inc.",
+  "base_currency": "USD",
+  "tolerance": {
+    "pct_of_po": 1.0,
+    "max_abs_usd": 250.0
+  },
+  "price_tolerance_pct": 1.0,
+  "line_match_min_similarity": 0.6,
+  "arithmetic_tolerance_usd": 0.01,
+  "dates": {
+    "as_of": "2026-12-25",
+    "stale_after_days": 180
+  },
+  "extraction": {
+    "ocr_enabled": true,
+    "min_field_confidence": 0.85,
+    "ocr_auto_approve_min_confidence": 0.9,
+    "llm_fill_confidence": 0.88,
+    "date_order": "MDY",
+    "top_line_vendor_confidence": 0.95
+  },
+  "llm": {
+    "model": "claude-haiku-5-5"
+  },
+  "required_fields": [
+    "vendor_name",
+    "invoice_number",
+    "invoice_date",
+    "po_number",
+    "subtotal",
+    "total"
+  ],
+  "near_duplicate_window_days": 30,
+  "review_policy": {
+    "ap_clerk": [
+      "LOW_CONFIDENCE",
+      "OCR_CONFIDENCE",
+      "AMBIGUOUS_DATE",
+      "LLM_FILLED",
+      "CONFLICT",
+      "CURRENCY_ASSUMED",
+      "STALE_INVOICE",
+      "FUTURE_DATED"
+    ],
+    "ap_manager_additional": [
+      "PRICE_VARIANCE",
+      "LINE_OVER_QUANTITY",
+      "LINE_OVER_AMOUNT",
+      "LINE_NOT_ON_PO",
+      "OVER_BILLED",
+      "NEAR_DUPLICATE",
+      "CURRENCY_MISMATCH"
+    ]
+  },
+  "currency_corroboration": true
+}

@@ -1,0 +1,8 @@
+vendor_id,vendor_name,aliases,status,currency
+V-1001,Northwind Industrial Supplies LLC,Northwind Industrial Supplies|Northwind Supplies,active,USD
+V-1002,ABC Industrial Supplies Inc.,ABC Industrial Supplies,active,USD
+V-1003,Brightline Logistics Inc.,Brightline Logistics,active,USD
+V-1004,Cobalt Facilities Services LLC,Cobalt Facilities Services,active,USD
+V-1005,Summit Print & Signage LLC,Summit Print and Signage,active,USD
+V-1006,Maple Office Solutions Ltd.,Maple Office Solutions,active,USD
+V-1007,Pinecrest Software GmbH,,blocked,EUR
